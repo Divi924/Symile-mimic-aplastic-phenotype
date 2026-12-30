@@ -29,11 +29,13 @@ ENV/
 *.RData
 
 # Generated outputs and figures
-outputs/
+outputs*/
+run_log*.txt
 *_results/
 figures/
 *.png
 *.pdf
+*.zip
 
 # OS/editor
 .DS_Store
